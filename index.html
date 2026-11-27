@@ -1,0 +1,107 @@
+<!-- 
+
+Welcome to GDB Online.
+GDB online is an online compiler and debugger tool for C, C++, Python, Java, PHP, Ruby, Perl,
+C#, OCaml, VB, Swift, Pascal, Fortran, Haskell, Objective-C, Assembly, HTML, CSS, JS, SQLite, Prolog.
+Code, Compile, Run and Debug online from anywhere in world.
+
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FarmFresh App</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #006b35;
+            color: white;
+        }
+
+        .splash-screen {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .logo {
+            width: 85px;
+            height: 85px;
+            background: white;
+            color: #087b40;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        .loader {
+            width: 35px;
+            height: 35px;
+            border: 4px solid #ffffff55;
+            border-top: 4px solid white;
+            border-radius: 50%;
+            margin-top: 35px;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        .small-text {
+            font-size: 11px;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="splash-screen">
+
+        <div class="logo">🌱</div>
+
+        <h1>FarmFresh</h1>
+
+        <p>
+            Fresh Farm Produce<br>
+            Better Tomorrow
+        </p>
+
+        <div class="loader"></div>
+
+        <div class="small-text">
+            Please Wait...
+        </div>
+
+    </div>
+
+</body>
+</html>
